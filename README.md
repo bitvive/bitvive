@@ -2,6 +2,6 @@
 
 ## About me
 
-I build macOS utilities and document tools around jobs I keep doing by hand. Lately I’ve been writing reusable skills for AI agents. The test I care about is the second run, when the input has changed and the agent still needs to check its own work.
+I write macOS apps and automate the IT jobs I’d rather not do twice. With AI agents, I care about the second run. Can the same skill handle a different document, catch a bad result, and show me what it checked?
 
-My other workbench is a Bambu P1S. I use AI to explore mechanisms and parametric CAD to turn them into parts I can print. For [CarbonPod 120](https://makerworld.com/de/models/3717342-carbonpod-120-refillable-carbon-filter), that meant designing a cartridge I could refill without replacing the filter housing.
+3D printing gives me a different way to debug a design. A part can look right in CAD and still need another half millimeter of clearance. I design for the person who has to take it apart, too. [CarbonPod 120](https://makerworld.com/de/models/3717342-carbonpod-120-refillable-carbon-filter) has a removable cartridge so you can refill the carbon and keep the housing.
