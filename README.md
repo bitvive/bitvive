@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./Titelbild.png">
-  <img src="./bitvive.svg" width="100%" alt="bitvive">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./Titelbild.png">
+    <img src="./bitvive.svg" width="100%" alt="bitvive Studios">
+  </picture>
+</p>
 
 I’m **Bitvive**. I write macOS apps, automate the IT tasks I keep repeating, and design parts for 3D printing. I make games under **bitvive Studios**.
 
