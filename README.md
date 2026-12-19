@@ -1,7 +1,14 @@
-![Bitvive in blue filament beside the Python expression print("Bitvive")](./Titelbild.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./Titelbild.png">
+  <img src="./bitvive.svg" width="100%" alt="bitvive">
+</picture>
 
-## About me
+I’m **Bitvive**. I write macOS apps, automate the IT tasks I keep repeating, and design parts for 3D printing. I make games under **bitvive Studios**.
 
-I write macOS apps and automate the IT jobs I’d rather not do twice. With AI agents, I care about the second run. Can the same skill handle a different document, catch a bad result, and show me what it checked?
+I like finding out what happens on the second run. Can an AI tool spot a mistake in a document it’s never seen before? When a filter runs out of fresh carbon, how much of it do you have to throw away?
 
-3D printing gives me a different way to debug a design. A part can look right in CAD and still need another half millimeter of clearance. I design for the person who has to take it apart, too. [CarbonPod 120](https://makerworld.com/de/models/3717342-carbonpod-120-refillable-carbon-filter) has a removable cartridge so you can refill the carbon and keep the housing.
+## Things you can try
+
+- **[HeyMochi!](https://github.com/bitvive/HeyMochi)** turns an Echo Show 5 into a little companion for Home Assistant. Watch Mochi’s face change as it listens, thinks and replies.
+- **[Astra Horizon](https://github.com/bitvive/AstraHorizonWallpaper)** is a silent, 40-second wallpaper loop for macOS and Windows. A blue-white star hangs over 28,000 drifting lights.
+- **[CarbonPod 120](https://makerworld.com/de/models/3717342-carbonpod-120-refillable-carbon-filter)** has a removable cartridge. When it’s time for fresh carbon, you keep the housing and refill the cartridge.
